@@ -1,0 +1,7 @@
+# Archivos que Git NO debe guardar
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+# Respaldos de datos personales exportados (no subirlos a GitHub)
+respaldo*.json
