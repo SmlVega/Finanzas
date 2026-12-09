@@ -5,3 +5,5 @@ Thumbs.db
 *.log
 # Respaldos de datos personales exportados (no subirlos a GitHub)
 respaldo*.json
+#  Mis apuntes personales: solo en mi computador
+apuntes/

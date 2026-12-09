@@ -12,6 +12,9 @@ dependencias ni Node.js. Los datos se guardan en `localStorage`.
 - Al revisar su código: explicar errores y mejoras; no reescribirlo sin permiso.
 - El usuario hace sus propios commits y push; enseñarle los comandos y qué hacen.
 - Responder en español, con lenguaje sencillo.
+- **Apuntes de repaso**: al terminar cada tema o lección, añadir lo aprendido a `apuntes/apuntes.md`
+  (ordenado, con tablas de comandos y ejemplos) y regenerar el Word con `python apuntes/generar_docx.py`.
+  El `.md` es la fuente; no editar el `.docx` a mano.
 
 ## Convenciones de código
 - Nombres de variables, funciones y archivos en español (`guardarDatos`, `movimientos.js`).
