@@ -16,6 +16,51 @@
         <section>
             <h2>Registrar movimiento</h2>
             <p>Registrar nuevos gastos o ingresos</p>
+
+            <form id="form-movimiento">
+
+                <!-- Campo 1: TIPO (lista desplegable) -->
+                <div>
+                    <label for="tipo">Tipo</label>
+                    <select id="tipo" required>
+                        <option value="">Seleccione una opcion</option>
+                        <option value="gasto">Gasto</option>
+                        <option value="ingreso">Ingreso</option>
+                    </select>
+                </div>
+
+                <!-- Campo 2: MONTO (número) -->
+                <div>
+                    <label for="monto">Monto</label>
+                    <input type="number" id="monto" min="0" required>
+                </div>
+
+                <div>
+                    <label for="categoria">Categoria</label>
+                    <select id="categoria" required>
+                        <option value="">Seleccione una opcion</option>
+                        <option value="alimentacion">Alimentación</option>
+                        <option value="salidas">Salidas</option>
+                        <option value="gasto-hormiga">Gasto hormiga</option>
+                        <option value="trabajo">Trabajo</option>
+                        <option value="recibos">Recibos</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="fecha">Fecha</label>
+                    <input type="date" id="fecha" required>
+                </div>
+
+                <div>
+                    <label for="motivo">Motivo</label>
+                    <input type="text" id="motivo" placeholder="opcional">
+
+                </div>
+
+                <button type="submit">Guardar</button>
+
+            </form>
         </section>
         <section>
             <h2>Resumen semanal</h2>
