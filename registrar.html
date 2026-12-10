@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrar movimiento</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>Mis finanzas</h1>
+    </header>
+    <main>
+        <section>
+            <h2>Registrar movimiento</h2>
+            <form id="form-movimiento">
+                <div>
+                    <label for="tipo">Tipo</label>
+                    <select id="tipo" required>
+                        <option value="">Opcion</option>
+                        <option value="ingreso">Ingreso</option>
+                        <option value="gasto">Gasto</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="categoria">Categoria</label>
+                    <select id="categoria" required>
+                        <option value="">Opcion</option>
+                        <option value="ingresos">Ingresos</option>
+                        <option value="gastos">Gastos fijos</option>
+                        <option value="salidas">Salidas</option>
+                        <option value="transporte">Transporte</option>
+                        <option value="gastos-hormiga">Gastos hormiga</option>
+                        <option value="compras">Compras</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="cantidad"></label>
+                    <input type="number" min="0" required placeholder="Cantidad">
+                </div>
+                <div>
+                    <label for="fecha">Fecha</label>
+                    <input type="date" required>
+                </div>
+                <div>
+                    <label for="descripcion">Motivo</label>
+                    <input type="text" placeholder="Opcional">
+                </div>
+                <button type="submit">Registrar</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Mis finanzas. Todos los derechos reservados.</p>
+    </footer>
+</body>
+
+</html>

@@ -13,79 +13,31 @@
         <h1>Mis finanzas</h1>
     </header>
     <main>
-        <section>
+        <a href="registrar.html" class="tarjeta">
             <h2>Registrar movimiento</h2>
-            <p>Registrar nuevos gastos o ingresos</p>
-
-            <form id="form-movimiento">
-
-                <!-- Campo 1: TIPO (lista desplegable) -->
-                <div>
-                    <label for="tipo">Tipo</label>
-                    <select id="tipo" required>
-                        <option value="">Seleccione una opcion</option>
-                        <option value="gasto">Gasto</option>
-                        <option value="ingreso">Ingreso</option>
-                    </select>
-                </div>
-
-                <!-- Campo 2: MONTO (número) -->
-                <div>
-                    <label for="monto">Monto</label>
-                    <input type="number" id="monto" min="0" required>
-                </div>
-
-                <div>
-                    <label for="categoria">Categoria</label>
-                    <select id="categoria" required>
-                        <option value="">Seleccione una opcion</option>
-                        <option value="alimentacion">Alimentación</option>
-                        <option value="salidas">Salidas</option>
-                        <option value="gasto-hormiga">Gasto hormiga</option>
-                        <option value="trabajo">Trabajo</option>
-                        <option value="recibos">Recibos</option>
-                    </select>
-                </div>
-
-                <div>
-                    <label for="fecha">Fecha</label>
-                    <input type="date" id="fecha" required>
-                </div>
-
-                <div>
-                    <label for="motivo">Motivo</label>
-                    <input type="text" id="motivo" placeholder="opcional">
-
-                </div>
-
-                <button type="submit">Guardar</button>
-
-            </form>
-        </section>
-        <section>
-            <h2>Resumen semanal</h2>
-            <p> Revisa tu resumen de gastos e ingresos a la semana</p>
-        </section>
-        <section>
-            <h2>Resumen mensual</h2>
-            <p> Revisa tu resumen de gastos e ingresos al mes</p>
-        </section>
-        <section>
+            <p> Registra tus gastos e ingresos</p>
+        </a>
+        <a href="resumen.html" class="tarjeta">
+            <h2>Resumen</h2>
+            <p> Revisa tu resumen de gastos e ingresos</p>
+            <!-- quiero un resumen y que pueda ver todo, sea mensual o semanal y hasta anual-->
+        </a>
+        <a href="plan-ahorros.html" class="tarjeta">
             <h2>Plan de ahorros</h2>
             <p> Ten tu plan de ahorro</p>
-        </section>
-        <section>
+        </a>
+        <a href="deudas.html" class="tarjeta">
             <h2>Deudas</h2>
             <p> Revisa tus deudas y gestiona su pago</p>
-        </section>
-        <section>
+        </a>
+        <a href="gastos-fijos.html" class="tarjeta">
             <h2>Gastos fijos</h2>
             <p> Revisa o agrega tus gastos fijos</p>
-        </section>
-        <section>
+        </a>
+        <a href="historial.html" class="tarjeta">
             <h2>Historial</h2>
             <p> Revisa tu historial de movimientos</p>
-        </section>
+        </a>
     </main>
     <footer>
         <p>&copy; 2026 Mis finanzas. Todos los derechos reservados.</p>

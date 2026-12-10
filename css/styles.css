@@ -28,3 +28,16 @@ footer {
     text-align: center;
     color: gray;
 }
+
+.tarjeta {
+    background-color: #ecf0f1;
+    padding: 23px;
+    margin: 12px auto;
+    border-radius: 25px;
+    text-decoration: none;
+    color: inherit;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+    max-width: 300px;
+    display: block;
+}
