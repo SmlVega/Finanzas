@@ -9,6 +9,7 @@ header {
     color: #ecf0f1;
     padding: 20px;
     text-align: center;
+    position: relative;
 }
 
 section {
@@ -37,7 +38,121 @@ footer {
     text-decoration: none;
     color: inherit;
     text-align: center;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
     max-width: 300px;
     display: block;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.tarjeta:hover {
+    background-color: #b0c2be;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+}
+
+.tarjeta:active {
+    transform: scale(0.92);
+    background-color: #586e6877;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1.5px solid #828c91;
+    border-radius: 18px;
+    font-size: 16px;
+    box-sizing: border-box;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s, transform 0.2s;
+}
+
+select:hover {
+    background-color: #474c5b20;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+input:hover {
+    background-color: #474c5b20;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #384240;
+    /* el color de tu header */
+}
+
+form {
+    display: block;
+    padding: 23px;
+    margin: 12px auto;
+    border-radius: 20px;
+    border: 1.8px solid #828c91;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+    max-width: 400px;
+
+}
+
+button {
+    border-radius: 20px;
+    padding: 10px;
+    margin: 15px auto;
+    display: block;
+    background-color: #1b221c39;
+    cursor: pointer;
+    width: 40%;
+    max-width: 200px;
+    border: 0.8px solid;
+    font-size: 15px;
+    font-weight: bold;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.2s, transform 0.2s;
+
+}
+
+button:hover {
+    background-color: #3c4f6586;
+    color: #c3c8c9;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.5);
+    transition: background-color 0.2s, color 0.2s, transform 0.2s;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+label {
+    display: block;
+    margin: 5px auto;
+    text-align: center;
+    color: #101923;
+}
+
+header a {
+    color: #ecf0f1;
+    text-decoration: none;
+    font-size: 25px;
+    background-color: #5b706c;
+    border-radius: 100%;
+    padding: 10px;
+    display: inline-block;
+    position: absolute;
+    left: 20px;
+    top: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+header a:hover {
+    background-color: #556c68;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.7);
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+header a:active {
+    transform: scale(0.95);
+    background-color: #475754
 }
